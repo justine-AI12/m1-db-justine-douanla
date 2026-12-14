@@ -1,0 +1,6 @@
+CREATE TABLE checkpoints (
+    connector_name VARCHAR2(100) PRIMARY KEY,
+    cursor_value VARCHAR2(4000) NOT NULL,
+    updated_at TIMESTAMP WITH TIME ZONE
+        DEFAULT SYSTIMESTAMP NOT NULL
+);
